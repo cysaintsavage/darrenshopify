@@ -9,12 +9,12 @@ import re
 from datetime import datetime
 from telethon import TelegramClient, events, Button
 
-CHECKER_API_URL = 'https://yorichixdead.up.railway.app/shopify?site=holiday-hack.myshopify.com&cc=4472270080201346|07|2029|140&proxy=p102.instantproxies.com:9294:7167:6ovM4BuhLNhC'
+CHECKER_API_URL = 'https://dry-dusk-74141-f4362a8da2e3.herokuapp.com/'
 
 API_ID = 33990838
 API_HASH = 'db2493f3d099768a43becc7b2f2c5226'
-BOT_TOKEN = '8981422160:AAHGi1QFD4asskSdcBfhLhO7IpUja3hRMMk'
-ADMIN_IDS = [8421362535]
+BOT_TOKEN = '9268450718:AAHxAr6zEsG9pjeMCjnqjdHeztp9yPBlE64'
+ADMIN_IDS = [8421362535,8646143770]
 
 def is_admin(user_id):
     return user_id in ADMIN_IDS
