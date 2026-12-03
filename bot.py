@@ -9,7 +9,13 @@ import re
 from datetime import datetime
 from telethon import TelegramClient, events, Button
 
-CHECKER_API_URL = 'https://dry-dusk-74141-f4362a8da2e3.herokuapp.com/'
+CHECKER_API_URL = [
+    "http://2.25.68.50:8181",
+    "http://2.25.68.55:8181",
+    "http://187.77.137.114:8181",
+    "http://187.127.214.93:8181",
+    "http://187.127.214.92:8181",
+]
 
 API_ID = 33990838
 API_HASH = 'db2493f3d099768a43becc7b2f2c5226'
